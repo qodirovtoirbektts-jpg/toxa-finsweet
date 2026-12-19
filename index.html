@@ -1,413 +1,142 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Finsweet — Professional moliyaviy konsalting va buxgalteriya</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231d4ed8'><path d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1.41 16.09V20h-2.67v-1.93c-1.71-.36-3.16-1.46-3.27-3.4h1.96c.1 1.05.82 1.87 2.65 1.87 1.96 0 2.4-.98 2.4-1.59 0-.83-.44-1.61-2.67-2.14-2.48-.6-4.18-1.62-4.18-3.67 0-1.72 1.39-2.84 3.11-3.21V4h2.67v1.95c1.86.45 2.79 1.86 2.85 3.39H14.3c-.05-.79-.6-1.76-2.22-1.76-1.37 0-2.07.67-2.07 1.48 0 .74.57 1.27 2.45 1.74 2.59.64 4.41 1.63 4.41 3.86.01 1.63-1.07 2.98-3.46 3.43z'/></svg>">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balans buxgalteriya (Toxa) — Kichik biznes uchun buxgalteriya, soliq va moliyaviy maslahat</title>
+<meta name="description" content="Birlamchi hujjatlarni Telegramʼga suratga olib yuborasiz, qolganini buxgalteringiz qiladi. Har oy oddiy tilda qisqa hisobot: qancha ishladingiz, qancha soliq, qancha qoldi.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--main:#065f46;--dark:#04201a;--accent:#b45309;--soft:#eef7f3;--font:'Inter'}</style>
 </head>
 <body>
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-calculator" aria-hidden="true"></i></span><span>Balans buxgalteriya <small>(Toxa)</small></span></a>
+    <nav class="nav" id="nav" aria-label="Asosiy menyu">
+      <a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#tartib">Qanday ishlaymiz</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a>
+    </nav>
+    <a class="btn small" href="#aloqa">Soʻrov yuborish</a>
+    <button class="burger" id="burger" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  </div>
+</header>
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="container nav-container">
-      <a href="#hero" class="logo">
-        <span class="logo-box">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
-        </span>
-        <span class="logo-name">fin<span>sweet</span></span>
-      </a>
-
-      <input type="checkbox" id="menu-toggle" class="menu-toggle">
-      <label for="menu-toggle" class="burger-btn" aria-label="Menyuni ochish">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
-
-      <nav class="nav-menu">
-        <a href="#haqimizda" class="nav-link">Biz haqimizda</a>
-        <a href="#xizmatlar" class="nav-link">Xizmatlar</a>
-        <a href="#afzalliklar" class="nav-link">Afzalliklar</a>
-        <a href="#tariflar" class="nav-link">Paketlar</a>
-        <a href="#fikrlar" class="nav-link">Fikrlar</a>
-        <a href="#maslahat" class="btn btn-blue nav-btn">Moliyaviy audit</a>
-      </nav>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="tag">Kichik biznes uchun buxgalteriya, soliq va moliyaviy maslahat</p>
+      <h1>Hisobotlar vaqtida topshiriladi — siz esa biznesingiz bilan bandsiz</h1>
+      <p class="lead">Birlamchi hujjatlarni Telegramʼga suratga olib yuborasiz, qolganini buxgalteringiz qiladi. Har oy oddiy tilda qisqa hisobot: qancha ishladingiz, qancha soliq, qancha qoldi.</p>
+      <div class="actions"><a class="btn" href="#aloqa">Soʻrov yuborish</a><a class="btn ghost" href="#xizmatlar">Narxlarni koʻrish</a></div>
+      <ul class="facts"><li><i class="fa-solid fa-clock" aria-hidden="true"></i>Shaxsiy buxgalter</li><li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Hisobotlar muddatidan oldin</li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Jarima boʻlsa, oʻzimiz toʻlaymiz</li></ul>
     </div>
-  </header>
+    <figure class="hero-photo"><img src="img/c04.jpg" alt="Balans buxgalteriya" width="960" height="640"></figure>
+  </div>
+</section>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="fin-badge"><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Biznes uchun oqilona moliya</div>
-        <h1 class="hero-title">Kompaniyangiz moliyasini aniq va xatarsiz boshqaring</h1>
-        <p class="hero-desc">
-          Finsweet — boshqaruv hisobi, soliq optimizatsiyasi va buxgalteriya autsorsingi orqali biznesingiz sof daromadini oshirishga koʻmaklashuvchi moliyaviy maslahatchi.
-        </p>
-        <div class="hero-actions">
-          <a href="#maslahat" class="btn btn-blue btn-lg">Bepul tahlil olish</a>
-          <a href="#xizmatlar" class="btn btn-outline-dark btn-lg">Xizmatlarimiz</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-box">
-            <span class="st-num">120+</span>
-            <span class="st-lbl">Kompaniya xizmatimizda</span>
-          </div>
-          <div class="stat-box">
-            <span class="st-num">35%</span>
-            <span class="st-lbl">Oʻrtacha soliq tejamkorligi</span>
-          </div>
-          <div class="stat-box">
-            <span class="st-num">100%</span>
-            <span class="st-lbl">Qonuniy kafolat</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="fin-card">
-          <div class="fc-head">
-            <span class="fc-badge">Real tahlil</span>
-            <span class="fc-date">Joriy chorak</span>
-          </div>
-          <div class="fc-metric">
-            <span class="fcm-label">Sof foyda marjasi</span>
-            <h3>24.8% <small class="text-green">+5.2%</small></h3>
-          </div>
-          <div class="fc-bars">
-            <div class="bar-col">
-              <div class="bar-fill" style="height: 50%;"></div>
-              <span>Yan</span>
-            </div>
-            <div class="bar-col">
-              <div class="bar-fill" style="height: 65%;"></div>
-              <span>Fev</span>
-            </div>
-            <div class="bar-col">
-              <div class="bar-fill" style="height: 80%;"></div>
-              <span>Mar</span>
-            </div>
-            <div class="bar-col active">
-              <div class="bar-fill" style="height: 95%;"></div>
-              <span>Apr</span>
-            </div>
-          </div>
-          <div class="fc-status">
-            <span><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Soliq xatarlari darajasi: <strong>0% (Xavfsiz)</strong></span>
-          </div>
-        </div>
-      </div>
+<section class="sec" id="xizmatlar">
+  <div class="wrap">
+    <div class="head"><h2>Xizmatlar va narxlar</h2><p>Narxlar 2026-yil uchun. Aniq summa buyurtma paytida kelishiladi.</p></div>
+    <div class="tabs" role="tablist"><button type="button" role="tab" data-g="" aria-selected="true">Hammasi</button><button type="button" role="tab" data-g="Buxgalteriya" aria-selected="false">Buxgalteriya</button><button type="button" role="tab" data-g="Soliq" aria-selected="false">Soliq</button><button type="button" role="tab" data-g="Maslahat" aria-selected="false">Maslahat</button></div>
+    <div class="items" id="items">
+      <article class="item" data-g="Buxgalteriya">
+        <div><h3>YaTT uchun</h3><p>Aylanmadan soliq, oylik hisobotlar</p></div>
+        <div class="price"><b>600 000 soʻm</b><span>/ oy</span><button type="button" class="pick" data-id="x0">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Buxgalteriya">
+        <div><h3>MChJ, 10 tagacha operatsiya</h3><p>Toʻliq buxgalteriya va kadrlar</p></div>
+        <div class="price"><b>1 500 000 soʻm</b><span>/ oy</span><button type="button" class="pick" data-id="x1">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Buxgalteriya">
+        <div><h3>MChJ, 50 tagacha operatsiya</h3><p>Ombor hisobi va ish haqi bilan</p></div>
+        <div class="price"><b>3 200 000 soʻm</b><span>/ oy</span><button type="button" class="pick" data-id="x2">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Soliq">
+        <div><h3>Hisobotlarni tiklash</h3><p>Oʻtgan davrlar uchun, oyiga</p></div>
+        <div class="price"><b>400 000 soʻm</b><span>/ oy</span><button type="button" class="pick" data-id="x3">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Soliq">
+        <div><h3>Soliq tekshiruvida ishtirok</h3><p>Tushuntirish va hujjatlar</p></div>
+        <div class="price"><b>2 000 000 soʻm</b><span>/ tekshiruv</span><button type="button" class="pick" data-id="x4">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Maslahat">
+        <div><h3>Moliyaviy tahlil</h3><p>Foyda va xarajatlar, narx siyosati boʻyicha tavsiya</p></div>
+        <div class="price"><b>1 200 000 soʻm</b><span>/ hisobot</span><button type="button" class="pick" data-id="x5">Tanlash</button></div>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- BIZ HAQIMIZDA -->
-  <section class="section bg-light" id="haqimizda">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Finsweet haqida</span>
-        <h2 class="section-title">Biznesingizning ishonchli moliyaviy direktori</h2>
-        <p class="section-desc">Biz murakkab raqamlarni sodda, tushunarli va qaror qabul qilish uchun qulay holatga keltiramiz.</p>
-      </div>
-
-      <div class="about-grid">
-        <div class="ab-box">
-          <div class="ab-icon"><i class="fa-solid fa-chart-column" aria-hidden="true"></i></div>
-          <h3>Shaffof hisob-kitob</h3>
-          <p>Kassadagi har bir soʻm, debitorlik va kreditorlik qarzdorliklar toʻliq nazorat ostida boʻladi.</p>
-        </div>
-        <div class="ab-box">
-          <div class="ab-icon"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></div>
-          <h3>Soliq qonunchiligiga moslik</h3>
-          <p>Oʻzbekiston Respublikasining amaldagi soliq kodeksiga toʻliq muvofiq, xavfsiz optimizatsiya.</p>
-        </div>
-        <div class="ab-box">
-          <div class="ab-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
-          <h3>Shartnomaviy javobgarlik</h3>
-          <p>Har qanday hisoblash xatosi yoki kechikish uchun moliyaviy javobgarlikni oʻz zimmamizga olamiz.</p>
-        </div>
-      </div>
+<section class="sec soft" id="biz-haqimizda">
+  <div class="wrap about">
+    <figure><img src="img/c07.jpg" alt="Balans buxgalteriya" loading="lazy" width="960" height="640"></figure>
+    <div>
+      <h2>Buxgalteringiz telefonini koʻtaradi</h2>
+      <p>Byuroda sakkiz nafar buxgalter ishlaydi va har birida 15 tadan ortiq mijoz boʻlmaydi. Shuning uchun savolingizga oʻsha kuni javob olasiz. Agar bizning xatoimiz sabab jarima kelsa, uni oʻzimiz qoplaymiz — bu shartnomada yozilgan.</p>
+      <ul class="ticks"><li><i class="fa-solid fa-check" aria-hidden="true"></i>Hujjatlar Telegram orqali</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Har oy qisqa moliyaviy hisobot</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Elektron imzo bilan ishlaymiz</li></ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- XIZMATLAR -->
-  <section class="section" id="xizmatlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Bizning yoʻnalishlar</span>
-        <h2 class="section-title">Moliya va buxgalteriya xizmatlari</h2>
-        <p class="section-desc">Startaplardan tortib yirik ishlab chiqaruvchilargacha kompleks yechimlar.</p>
-      </div>
+<section class="sec" id="tartib">
+  <div class="wrap">
+    <div class="head"><h2>Qanday ishlaymiz</h2></div>
+    <ol class="steps"><li><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i><h3>Tanishuv</h3><p>Biznesingiz va hujjatlaringiz</p></li><li><i class="fa-solid fa-comments" aria-hidden="true"></i><h3>Shartnoma</h3><p>Narx va javobgarlik</p></li><li><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><h3>Hujjatlar</h3><p>Telegram orqali yuborasiz</p></li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><h3>Hisobot</h3><p>Har oy oddiy tilda</p></li></ol>
+  </div>
+</section>
 
-      <div class="services-grid">
-        <div class="serv-card">
-          <div class="sc-icon"><i class="fa-solid fa-file-invoice" aria-hidden="true"></i></div>
-          <h3>Buxgalteriya autsorsingi</h3>
-          <p>Birlamchi hujjatlar, 1C hisobi, bank operatsiyalari va davlat organlariga hisobotlarni topshirish.</p>
-          <span class="sc-link">Batafsil →</span>
-        </div>
+<section class="sec soft" id="savollar">
+  <div class="wrap narrow">
+    <div class="head"><h2>Koʻp beriladigan savollar</h2></div>
+    <details open><summary>Oldingi buxgalterdan keyin ishni davom ettira olasizlarmi?</summary><p>Ha, birinchi oy hujjatlarni tekshirib, xatolarni roʻyxat qilamiz va tuzatish rejasini beramiz.</p></details>
+    <details><summary>Ofisga kelish shartmi?</summary><p>Yoʻq, hamma ish onlayn. Faqat shartnoma imzolashda bir marta uchrashamiz.</p></details>
+    <details><summary>Narx oʻzgarib turadimi?</summary><p>Operatsiyalar soni oshsa, oldindan kelishib tarifni almashtiramiz.</p></details>
+  </div>
+</section>
 
-        <div class="serv-card">
-          <div class="sc-icon"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i></div>
-          <h3>Soliq rejalashtirish</h3>
-          <p>Qonuniy imtiyozlardan unumli foydalanish va biznesingiz uchun eng optimal soliq rejimini tanlash.</p>
-          <span class="sc-link">Batafsil →</span>
-        </div>
-
-        <div class="serv-card">
-          <div class="sc-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
-          <h3>Boshqaruv hisobi (CFO)</h3>
-          <p>P&L (Foyda va zararlar), Cash Flow (Pul oqimi) va Balance Sheet hisobotlarini avtomatlashtirish.</p>
-          <span class="sc-link">Batafsil →</span>
-        </div>
-
-        <div class="serv-card">
-          <div class="sc-icon"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></div>
-          <h3>Ichki moliyaviy audit</h3>
-          <p>Davlat soliq tekshiruvidan oldin kamchiliklarni aniqlash va ortiqcha jarimalardan saqlab qolish.</p>
-          <span class="sc-link">Batafsil →</span>
-        </div>
-      </div>
+<section class="sec dark" id="aloqa">
+  <div class="wrap contact">
+    <div>
+      <h2>Maslahat olish</h2>
+      <p>Formani toʻldiring, ish vaqtida 15 daqiqa ichida qoʻngʻiroq qilamiz.</p>
+      <ul class="info">
+        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+998712029137">+998 71 202 91 37</a></li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Toshkent, Yunusobod tumani, Shahriston koʻchasi, 2-uy, 5-ofis<small>Moʻljal: «Shahriston» metrosi</small></span></li>
+        <li><i class="fa-solid fa-clock" aria-hidden="true"></i>Dush – Juma 9:00 – 18:00</li>
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i>balans@buxgalter-namuna.uz</li>
+        <li><i class="fa-brands fa-telegram" aria-hidden="true"></i>Telegram: @balans_buxgalter</li>
+      </ul>
     </div>
-  </section>
+    <form class="form" id="form" novalidate>
+      <label>Ismingiz<input id="f-name" name="name" autocomplete="name" placeholder="Masalan: Dilnoza" required></label>
+      <label>Telefon raqamingiz<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67" required></label>
+      <label>Xizmat<select id="f-item" name="item"><option value="x0">YaTT uchun — 600 000 soʻm</option><option value="x1">MChJ, 10 tagacha operatsiya — 1 500 000 soʻm</option><option value="x2">MChJ, 50 tagacha operatsiya — 3 200 000 soʻm</option><option value="x3">Hisobotlarni tiklash — 400 000 soʻm</option><option value="x4">Soliq tekshiruvida ishtirok — 2 000 000 soʻm</option><option value="x5">Moliyaviy tahlil — 1 200 000 soʻm</option></select></label>
+      <div class="row2">
+        <label>Oyiga operatsiyalar soni<input id="f-extra" name="extra" type="number" min="1" value="10"></label>
 
-  <!-- AFZALLIKLAR -->
-  <section class="section bg-light" id="afzalliklar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Nega Finsweet?</span>
-        <h2 class="section-title">Oʻz shtatingizdagi buxgalterdan 3 barobar manfaatli</h2>
-        <p class="section-desc">Kasallik taʼtili, qoʻshimcha soliqlar va ish oʻrni xarajatlaridan ozod boʻlasiz.</p>
       </div>
+      <label>Izoh<textarea id="f-note" name="note" rows="3" placeholder="Qoʻshimcha istaklaringiz"></textarea></label>
+      <p class="sum" id="sum" aria-live="polite"></p>
+      <button class="btn wide" type="submit">Soʻrov yuborish</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
 
-      <div class="benefits-grid">
-        <div class="ben-item">
-          <div class="bi-icon"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
-          <h3>Butun boshli mutaxassislar jamoasi</h3>
-          <p>Bitta buxgalter oʻrniga sizga bosh buxgalter, soliq yurist va moliya tahlilchisi xizmat koʻrsatadi.</p>
-        </div>
-        <div class="ben-item">
-          <div class="bi-icon"><i class="fa-solid fa-laptop" aria-hidden="true"></i></div>
-          <h3>Zamonaviy dasturiy taʼminot</h3>
-          <p>1C 8.3, Didox, Soliq.uz va hisobot tizimlari bilan toʻliq integratsiyalashgan ish jarayoni.</p>
-        </div>
-        <div class="ben-item">
-          <div class="bi-icon"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i></div>
-          <h3>Telegram orqali tezkor aloqa</h3>
-          <p>Barcha savollaringiz va hisob-faktura tasdiqlariga shaxsiy menedjeringiz 15 daqiqada javob beradi.</p>
-        </div>
-        <div class="ben-item">
-          <div class="bi-icon"><i class="fa-solid fa-lock" aria-hidden="true"></i></div>
-          <h3>Maxfiylik va sugʻurta</h3>
-          <p>Moliyaviy koʻrsatkichlaringiz sir tutilishi rasmiy shartnoma bilan kafolatlanadi.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TARIFLAR -->
-  <section class="section" id="tariflar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Tariflar</span>
-        <h2 class="section-title">Shaffof oylik abonent toʻlovlari</h2>
-        <p class="section-desc">Hujjatlar aylanmasi va operatsiyalar hajmiga mos qulay paketlar.</p>
-      </div>
-
-      <div class="pricing-grid">
-        <div class="price-box">
-          <h3>Boshlangʻich</h3>
-          <p class="pb-sub">Xizmat koʻrsatish va kichik savdo uchun</p>
-          <div class="pb-cost">
-            <span class="c-val">1 200 000</span>
-            <span class="c-per">soʻm / oyiga</span>
-          </div>
-          <ul class="pb-list">
-            <li>Oyiga 30 tagacha hisob-faktura</li>
-            <li>5 tagacha xodim ish haqi hisobi</li>
-            <li>Barcha oylik va choraklik hisobotlar</li>
-            <li>Soliq konsultanti koʻmagi</li>
-          </ul>
-          <a href="#maslahat" class="btn btn-outline-dark btn-block">Tanlash</a>
-        </div>
-
-        <div class="price-box featured-box">
-          <div class="p-badge">Tavsiya etiladi</div>
-          <h3>Standart Biznes</h3>
-          <p class="pb-sub">Oʻrta korxonalar va distribyutorlar uchun</p>
-          <div class="pb-cost">
-            <span class="c-val">2 500 000</span>
-            <span class="c-per">soʻm / oyiga</span>
-          </div>
-          <ul class="pb-list">
-            <li>Oyiga 100 tagacha hisob-faktura</li>
-            <li>15 tagacha xodim kadrlar hisobi</li>
-            <li>P&L va Cash Flow boshqaruv hisoboti</li>
-            <li>Shaxsiy bosh buxgalter biriktiriladi</li>
-            <li>Kunlik bank toʻlovlarini yuritish</li>
-          </ul>
-          <a href="#maslahat" class="btn btn-blue btn-block">Tanlash</a>
-        </div>
-
-        <div class="price-box">
-          <h3>Keng qamrovli CFO</h3>
-          <p class="pb-sub">Ishlab chiqarish va yirik savdo tarmoqlari</p>
-          <div class="pb-cost">
-            <span class="c-val">4 800 000</span>
-            <span class="c-per">soʻm / oyiga</span>
-          </div>
-          <ul class="pb-list">
-            <li>Cheksiz operatsiyalar va schyotlar</li>
-            <li>Tannarxni chuqur tahlil qilish</li>
-            <li>Investitsiya va budjetlashtirish</li>
-            <li>Soliq tekshiruvlarida toʻliq himoya</li>
-          </ul>
-          <a href="#maslahat" class="btn btn-outline-dark btn-block">Tanlash</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FIKRLAR -->
-  <section class="section bg-light" id="fikrlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Mijozlarimiz</span>
-        <h2 class="section-title">Kompaniya rahbarlari nima deyishadi?</h2>
-        <p class="section-desc">Bizga moliyasini ishongan muvaffaqiyatli bizneslar.</p>
-      </div>
-
-      <div class="reviews-grid">
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Buxgalteriya shtatimizni Finsweet autsorsingiga oʻtkazganimizdan keyin oylik xarajatlarimiz deyarli 40% qisqardi. Soliq hisobotlari doim muddatidan oldin topshiriladi."</p>
-          <div class="rev-author">
-            <strong>Doniyor Toʻrayev</strong>
-            <span>"Apex Logistika" MCHJ direktori</span>
-          </div>
-        </div>
-
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"P&L hisobotlari orqali qaysi mahsulotimiz zararga kirayotganini aniqlab oldik. Moliyaviy maslahatlar biznesimizni keyingi bosqichga olib chiqdi."</p>
-          <div class="rev-author">
-            <strong>Nigora Mahmudova</strong>
-            <span>"Eco Decor" mebel saloni asoschisi</span>
-          </div>
-        </div>
-
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Soliq auditi oʻtkazib berishdi va tekshiruv oldidan barcha hujjatlarni tartibga solib qoʻyishdi. Hech qanday jarimasiz tekshiruvdan oʻtdik. Rahmat katta!"</p>
-          <div class="rev-author">
-            <strong>Jamshid Xoliqov</strong>
-            <span>"Smart Distribution" taʼsischisi</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- MASLAHAT / FORMA -->
-  <section class="section" id="maslahat">
-    <div class="container">
-      <div class="consult-box">
-        <div class="consult-text">
-          <span class="sub-title text-blue-light">Birinchi qadam</span>
-          <h2 class="consult-title">Biznesingizning dastlabki moliyaviy auditini oling</h2>
-          <p class="consult-desc">
-            Kompaniyangiz faoliyati haqida qisqacha yozing. Ekspertlarimiz 24 soat ichida bepul dastlabki xulosa tayyorlab berishadi.
-          </p>
-          <div class="consult-contacts">
-            <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Toshkent sh., Chilonzor tumani, Bunyodkor koʻchasi, 42-uy</p>
-            <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +998 71 200 44 22</p>
-            <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> info@finsweet-namuna.uz</p>
-          </div>
-        </div>
-
-        <div class="consult-form-container">
-          <form class="consult-form" action="#maslahat" method="get">
-            <div class="form-group">
-              <label for="fs-comp">Kompaniya nomi</label>
-              <input type="text" id="fs-comp" placeholder="Masalan: Orient Savdo MCHJ" required>
-            </div>
-            <div class="form-group">
-              <label for="fs-name">Aloqadagi shaxs (Ism)</label>
-              <input type="text" id="fs-name" placeholder="Masalan: Sardorbek" required>
-            </div>
-            <div class="form-group">
-              <label for="fs-phone">Telefon raqam</label>
-              <input type="tel" id="fs-phone" placeholder="+998 90 123 45 67" required>
-            </div>
-            <div class="form-group">
-              <label for="fs-service">Qaysi xizmat qiziqtirmoqda?</label>
-              <select id="fs-service">
-                <option value="bux">Toʻliq buxgalteriya autsorsingi</option>
-                <option value="tax">Soliq optimizatsiyasi</option>
-                <option value="cfo">Boshqaruv hisobi (CFO)</option>
-                <option value="audit">Moliyaviy audit</option>
-              </select>
-            </div>
-            <button type="submit" class="btn btn-blue btn-block btn-lg">Audit buyurtma qilish</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="logo">
-            <span class="logo-box">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
-            </span>
-            <span class="logo-name text-white">fin<span>sweet</span></span>
-          </div>
-          <p class="brand-info">
-            Oʻzbekiston korxonalari uchun zamonaviy buxgalteriya, soliq konsaltingi va moliyaviy boshqaruv xizmatlari.
-          </p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Xizmatlar</h4>
-          <ul>
-            <li><a href="#xizmatlar">Buxgalteriya hisobi</a></li>
-            <li><a href="#xizmatlar">Soliq maslahati</a></li>
-            <li><a href="#xizmatlar">Boshqaruv hisobi</a></li>
-            <li><a href="#xizmatlar">Moliyaviy audit</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Kompaniya</h4>
-          <ul>
-            <li><a href="#haqimizda">Biz haqimizda</a></li>
-            <li><a href="#tariflar">Xizmat paketlari</a></li>
-            <li><a href="#afzalliklar">Afzalliklarimiz</a></li>
-            <li><a href="#fikrlar">Mijozlar fikrlari</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Aloqa</h4>
-          <p>Toshkent sh., Bunyodkor koʻchasi, 42-uy</p>
-          <p>+998 71 200 44 22</p>
-          <p>Du — Ju: 09:00 — 18:00</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Finsweet Moliya Guruhi. Barcha huquqlar himoyalangan.</p>
-        <p class="demo-notice">Bu namunaviy dizayn</p>
-      </div>
-    </div>
-  </footer>
-
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-calculator" aria-hidden="true"></i></span><span>Balans buxgalteriya <small>(Toxa)</small></span></a><p>Kichik biznes uchun buxgalteriya, soliq va moliyaviy maslahat.</p></div>
+    <div><h3>Boʻlimlar</h3><a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a></div>
+    <div><h3>Aloqa</h3><span>+998 71 202 91 37</span><span>Dush – Juma 9:00 – 18:00</span></div>
+  </div>
+  <div class="wrap fine">
+    <p>UI namunasi: kompaniya, manzil, telefon va narxlar namuna uchun yozilgan.</p>
+    <p>Suratlar: <a href="https://commons.wikimedia.org/wiki/File:Latte_and_calculator.jpg">Dennis Wong from Hong Kong, Hong Kong</a>, CC BY 2.0; <a href="https://commons.wikimedia.org/wiki/File:Pathways_Summary_to_become_RPA.jpg">Jamesdgreen2016</a>, CC BY-SA 4.0 — Wikimedia Commons.</p>
+  </div>
+</footer>
+<script>window.ITEMS=[{"id":"x0","name":"YaTT uchun","price":600000},{"id":"x1","name":"MChJ, 10 tagacha operatsiya","price":1500000},{"id":"x2","name":"MChJ, 50 tagacha operatsiya","price":3200000},{"id":"x3","name":"Hisobotlarni tiklash","price":400000},{"id":"x4","name":"Soliq tekshiruvida ishtirok","price":2000000},{"id":"x5","name":"Moliyaviy tahlil","price":1200000}];</script>
+<script src="app.js"></script>
 </body>
 </html>
-
